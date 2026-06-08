@@ -58,8 +58,8 @@ export default function Contact() {
                   <div>
                     <h4 style={{ fontSize: '1.1rem', marginBottom: '0.35rem' }}>Registered Office Address</h4>
                     <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)', lineHeight: 1.5 }}>
-                      Ward No. 5, Gram Post, Sipat Ujwal Nagar,<br/>
-                      Bilaspur, Chhattisgarh, Pin-495555, India
+                      123, Charity Street, City Name,<br/>
+                      State, Pin-123456, India
                     </p>
                   </div>
                 </div>
@@ -77,8 +77,8 @@ export default function Contact() {
                   <div>
                     <h4 style={{ fontSize: '1.1rem', marginBottom: '0.35rem' }}>Electronic Enquiries</h4>
                     <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                      General: <a href="mailto:support@inamigosfoundation.org.in" style={{ color: 'var(--primary-green)', fontWeight: 600 }}>support@inamigosfoundation.org.in</a><br/>
-                      Secondary: <a href="mailto:inamigosfoundation@gmail.com" style={{ color: 'var(--primary-green)', fontWeight: 600 }}>inamigosfoundation@gmail.com</a>
+                      General: <a href="mailto:info@yourngo.org" style={{ color: 'var(--primary-green)', fontWeight: 600 }}>info@yourngo.org</a><br/>
+                      Secondary: <a href="mailto:yourngo@gmail.com" style={{ color: 'var(--primary-green)', fontWeight: 600 }}>yourngo@gmail.com</a>
                     </p>
                   </div>
                 </div>
@@ -96,7 +96,7 @@ export default function Contact() {
                   <div>
                     <h4 style={{ fontSize: '1.1rem', marginBottom: '0.35rem' }}>Phone Assistance</h4>
                     <p style={{ fontSize: '0.9rem', color: 'var(--text-muted)' }}>
-                      Emergency/Volunteer line: <strong style={{ color: 'var(--text-dark)' }}>+91 6267309902</strong><br/>
+                      Emergency/Volunteer line: <strong style={{ color: 'var(--text-dark)' }}>+91 99999 99999</strong><br/>
                       Office hours: Mon to Sat (09:00 AM - 06:00 PM)
                     </p>
                   </div>
@@ -114,7 +114,7 @@ export default function Contact() {
               }}>
                 <iframe 
                   title="InAmigos Foundation Location Map"
-                  src="https://maps.google.com/maps?q=Sipat%20Bilaspur%20Chhattisgarh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                  src="https://maps.google.com/maps?q=New%20Delhi%20India&t=&z=13&ie=UTF8&iwloc=&output=embed"
                   width="100%" 
                   height="100%" 
                   style={{ border: 0 }} 

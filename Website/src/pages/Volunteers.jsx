@@ -126,10 +126,10 @@ export default function Volunteers() {
               ) : (
                 <form onSubmit={handleSubmit}>
                   <div className="form-group">
-                    <label className="form-label">Full Name *</label>
+                    <label className="form-label">Your Full Name *</label>
                     <input 
                       type="text" className="form-control" name="fullName" required
-                      value={formData.fullName} onChange={handleInputChange} placeholder="Priya Iyer"
+                      value={formData.fullName} onChange={handleInputChange} placeholder="e.g. Aditya Sharma"
                     />
                   </div>
                   
@@ -138,7 +138,7 @@ export default function Volunteers() {
                       <label className="form-label">Email Address *</label>
                       <input 
                         type="email" className="form-control" name="email" required
-                        value={formData.email} onChange={handleInputChange} placeholder="priya@example.com"
+                        value={formData.email} onChange={handleInputChange} placeholder="aditya@example.com"
                       />
                     </div>
                     <div className="form-group">

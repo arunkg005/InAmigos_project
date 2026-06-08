@@ -38,11 +38,11 @@ export default function Navbar({ currentPage, setCurrentPage, onDonateClick, cur
         borderBottom: '1px solid rgba(255, 255, 255, 0.05)'
       }}>
         <div style={{ display: 'flex', gap: '1.25rem', alignItems: 'center' }}>
-          <a href="mailto:support@inamigosfoundation.org.in" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#94A3B8' }} className="top-link">
-            <FaEnvelope style={{ color: 'var(--primary-green)' }} /> support@inamigosfoundation.org.in
+          <a href="mailto:info@yourngo.org" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#94A3B8' }} className="top-link">
+            <FaEnvelope style={{ color: 'var(--primary-green)' }} /> info@yourngo.org
           </a>
-          <a href="tel:+916267309902" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#94A3B8' }} className="top-link">
-            <FaPhone style={{ color: 'var(--primary-green)' }} /> +91 6267309902
+          <a href="tel:+919999999999" style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', color: '#94A3B8' }} className="top-link">
+            <FaPhone style={{ color: 'var(--primary-green)' }} /> +91 99999 99999
           </a>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem' }}>

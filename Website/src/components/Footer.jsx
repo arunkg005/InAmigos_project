@@ -148,7 +148,7 @@ export default function Footer({ setCurrentPage }) {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem', fontSize: '0.8rem', marginTop: '0.5rem' }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                <FaMapMarkerAlt style={{ color: 'var(--primary-green)', flexShrink: 0 }} /> Ward 5, Sipat Ujwal Nagar, Bilaspur, CG 495555
+                <FaMapMarkerAlt style={{ color: 'var(--primary-green)', flexShrink: 0 }} /> 123, Charity Street, City Name, State 123456
               </span>
             </div>
           </div>
