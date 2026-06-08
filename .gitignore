@@ -19,3 +19,11 @@ dist/
 *.sln
 *.sw?
 .DS_Store
+
+# Documentation & Internship Reports
+gpt_problems_summary.md
+internship_report_content.md
+internship_report_procedure.md
+linkedin_post_plan.md
+problems.md
+internship_report_human.md
